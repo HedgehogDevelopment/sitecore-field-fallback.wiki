@@ -4,7 +4,7 @@ Demo
 ----
 In the screen shot below, notice how the `DemoEmptyField` field of the `NoValues2` item is showing the value from the `AncestorDemo` item. Also notice that we have fallback "validators" next to the field and in the gutter showing a yellow square indicating that there are fallback values in place.
 
-![Ancestor Field Fallback Demo](/Demo-AncestorFallback.png)
+![Ancestor Field Fallback Demo](demo-ancestorfallback.png)
 
 Configuration
 ----
@@ -12,4 +12,4 @@ Configuration
 2. Each field that requires Ancestor Fallback needs to have the `EnableAncestorFallback` field checked.  
 *By default, 'EnableAncestorFallback' is NOT a shared field. You can set it to shared on the 'Template Field' item(/sitecore/templates/System/Templates/Template field)*
 
-![Ancestor Field Fallback Configuration](/Configuration-AncestorFallback.png)
+![Ancestor Field Fallback Configuration](configuration-ancestorfallback.png)
