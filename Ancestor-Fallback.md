@@ -9,6 +9,7 @@ In the screen shot below, notice how the `DemoEmptyField` field of the `NoValues
 Configuration
 ----
 1. Make sure that the `AncestorFallbackProcessor` is enabled in your configuration file.
-2. Each field that requires Ancestor Fallback needs to have the `EnableAncestorFallback` field checked.
+2. Each field that requires Ancestor Fallback needs to have the `EnableAncestorFallback` field checked.  
+*By default, 'EnableAncestorFallback' is NOT a shared field. You can set it to shared on the 'Template Field' item(/sitecore/templates/System/Templates/Template field)*
 
 ![Ancestor Field Fallback Configuration](http://www.hhogdev.com/images/github/fieldfallback-ancestor-config.png)
