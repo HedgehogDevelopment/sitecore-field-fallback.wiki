@@ -12,4 +12,4 @@ Configuration
 2. Each field that requires Ancestor Fallback needs to have the `EnableAncestorFallback` field checked.  
 *By default, 'EnableAncestorFallback' is NOT a shared field. You can set it to shared on the 'Template Field' item(/sitecore/templates/System/Templates/Template field)*
 
-![Ancestor Field Fallback Configuration](configuration-ancestorfallback.png)
+![Ancestor Field Fallback Configuration](https://raw.githubusercontent.com/wiki/HedgehogDevelopment/sitecore-field-fallback/Configuration-AncestorFallback.PNG)
