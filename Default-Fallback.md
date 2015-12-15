@@ -5,4 +5,6 @@ Furthermore, if a `__standard value` has a token in a field then an item, at cre
 
 Configuration
 ----
-The field that is to have a default fallback value should be edited such that there is a value in the DefaultFieldFallback field.
+The field that is to have a default fallback value should be edited such that there is a value in the 'DefaultFieldFallback' field.
+
+*By default, 'DefaultFieldFallback' is NOT a shared field. You can set it to shared on the 'Template Field' item(/sitecore/templates/System/Templates/Template field)*
