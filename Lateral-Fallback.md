@@ -1,5 +1,7 @@
 A field falls back to the value of another field, or chain of fields
 
+![Demo Lateral Field Fallback](https://raw.githubusercontent.com/wiki/HedgehogDevelopment/sitecore-field-fallback/Demo-LateralFallback.PNG)
+
 Configuration
 ----
 1. If a template has a field that requires lateral fallback then that template must be based on the `/sitecore/templates/System/Templates/Fallback template` template not `/sitecore/templates/System/Templates/Standard template`
